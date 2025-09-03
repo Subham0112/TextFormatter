@@ -37,7 +37,7 @@ export default function TextForm({showAlert, mode}) {
     }
   return (
     <>
-      <div className="container d-flex justify-content-center align-items-center" style={{ minHeight: '60vh' }}>
+      <div className="container d-flex justify-content-center align-items-center" style={{ minHeight: '50vh' }}>
         <div className={`card shadow p-4 bg-${mode} text-${mode==='light'?'dark':'light'}`}>
           <h4 className="text-center mb-4">Formatter</h4>
             <div className="mb-3">
